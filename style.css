@@ -1,0 +1,15 @@
+p {
+    color: rgb(20, 226, 216);
+}
+.highlight {
+    background-color: yellow;
+}
+div h2 {
+    color: blue;
+}
+.colors {
+    color: red;                    /* 顏色名稱 */
+    color: #ff0000;                /* 16進位 */
+    color: rgb(255, 0, 0);         /* RGB */
+    color: rgba(255, 0, 0, 0.5);   /* RGBA (透明度) */
+}
